@@ -14,7 +14,7 @@ start_time|string|start time of activity
 end_time|string|end time of activity
 location|string|where to hold
 
-** Example **
+**Example**
 ```
 {
     {
