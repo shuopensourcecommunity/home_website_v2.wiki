@@ -13,6 +13,7 @@ imgs|json|list of imgs url
 start_time|string|start time of activity
 end_time|string|end time of activity
 location|string|where to hold
+link|string|detail page of this activity
 
 **Example**
 ```
@@ -28,8 +29,13 @@ location|string|where to hold
         start_time: "",
         end_time: "",
         location: "",
+        link: ""
     },
-    {},
-    {},
+    {
+        ...
+    },
+    {
+        ...
+    },
 }
 ```
